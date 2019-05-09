@@ -1,27 +1,7 @@
-# Overview
-### [Quick start](Quick-start)	 
+# [Overview](Overview)	
 
- [Examples](Examples)	
+# Installation from Sources	
+ [Linux](Installation-from-sources-Linux)	
+ [MacOS](Installation-from-sources-MacOS)	
 
- [Features](Features)	
-
-# Test Design	
- [Interfaces](Interfaces)	
-
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
+# [User Manual](User-Manual)
