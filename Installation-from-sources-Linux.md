@@ -13,6 +13,7 @@ sudo apt-get install libboost-all-dev libopencv-dev qt5-default
 - Build app
 ```Shell
 git clone https://github.com/stasysp/markup_tool
+cd markup_tool
 mkdir build
 cd build
 cmake ..
