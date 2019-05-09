@@ -1,1 +1,0 @@
-How to use git [rus]: https://habr.com/ru/post/106912/
