@@ -63,7 +63,7 @@ The track becomes two with different IDs.
 
 ![Split_2](https://github.com/RomanN91/markup_tool_imgs/blob/master/split_2.png?raw=true)
 
-## Unite Tracks
+### Unite Tracks
 
 To unite two tracks select them and then press 'Unite'.
 
