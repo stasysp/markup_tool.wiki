@@ -22,7 +22,7 @@ make
 ```
 - Download weights
 ```Shell
-wget https://pjreddie.com/media/files/yolov3.weights data/models/yolo3/yolov3.weights
+wget https://pjreddie.com/media/files/yolov3.weights -O data/models/yolo3/yolov3.weights
 ```
 
 - From ../build/ run app
