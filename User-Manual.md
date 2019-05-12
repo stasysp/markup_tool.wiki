@@ -1,7 +1,7 @@
 # Quick Start
 
-Every mark up task starts with loading a video. The video might be a '.mp4' or '.avi' file as well as a dir with video frames saved as images. First of all press 'Load Video' button and choose the video in the dialog window.
-Our program is shipped with the test video from MOT dataset set as a bunch of image frames, it can be found in your build directory at 'data/test/MOT16-04/img1/'. You can download additional test video files at the link: ###
+Every mark up task starts with loading a video. Now we support video set as a bunch of images in lossless format '.png' - that is an usual use case because that's how tracking algorithms are usually trained to avoid training on lossy compressed videos. First of all press 'Load Video' button and choose the video in the dialog window.
+Our program is shipped with the test video from MOT dataset set as a bunch of image frames, it can be found in your build directory at 'data/test/MOT16-04/img1/'. You can download additional test video files at the [link](https://yadi.sk/d/PQ1FAx0KExTwKg).
 
 ![Loading Video](https://github.com/RomanN91/markup_tool_imgs/blob/master/load_video.png?raw=true)
 
